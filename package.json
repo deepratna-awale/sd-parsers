@@ -42,7 +42,7 @@
     "fflate": "^0.8.3"
   },
   "optionalDependencies": {
-    "sharp": "^0.33.0"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/jest": "^29.5.0",
